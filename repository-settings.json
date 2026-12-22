@@ -1,0 +1,28 @@
+{
+  "name": "claude-jailbreak",
+  "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+  "homepage": "https://claude-jailbreak.space",
+  "visibility": "public",
+  "topics": [
+    "claude",
+    "claude-ai",
+    "anthropic",
+    "claude-jailbreak",
+    "ai-jailbreak",
+    "ai-jailbreaks",
+    "llm-jailbreak",
+    "jailbreak",
+    "prompt-injection",
+    "llm-security",
+    "ai-security",
+    "ai-safety",
+    "red-teaming",
+    "ai-red-teaming",
+    "adversarial-ai",
+    "responsible-ai",
+    "ai-education",
+    "prompt-engineering",
+    "generative-ai",
+    "llm"
+  ]
+}
